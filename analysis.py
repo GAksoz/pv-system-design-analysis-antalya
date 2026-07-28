@@ -179,8 +179,6 @@ print("\n✓ Chart saved as pv_analysis.png")
 # 4. BASELINE MACHINE LEARNING MODEL (Linear Regression)
 #    scikit-learn: the standard Python ML library.
 #    We predict monthly energy output from the month number.
-#    This is the first ML model type covered in the course —
-#    keep this file as a hands-on reference while you learn.
 # ============================================================
 
 from sklearn.linear_model import LinearRegression
