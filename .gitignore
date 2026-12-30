@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+outputs/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.xlsx
